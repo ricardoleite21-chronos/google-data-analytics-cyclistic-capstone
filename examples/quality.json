@@ -1,0 +1,42 @@
+{
+  "mode": "demo",
+  "synthetic": true,
+  "counts": {
+    "input": 3604,
+    "accepted": 3600,
+    "duplicate_id": 1,
+    "invalid_timestamp": 1,
+    "duration_out_of_range": 1,
+    "invalid_category": 1
+  },
+  "rejected": 4,
+  "missing_station_accepted": 1191,
+  "observed_months": [
+    "2023-01",
+    "2023-02",
+    "2023-03",
+    "2023-04",
+    "2023-05",
+    "2023-06",
+    "2023-07",
+    "2023-08",
+    "2023-09",
+    "2023-10",
+    "2023-11",
+    "2023-12"
+  ],
+  "files": [
+    {
+      "file": "synthetic_trips.csv",
+      "sha256": "383c9b2ed04a02ef2d3c1abc519575102fd53f612b3940a07c9385453481dd5b",
+      "counts": {
+        "input": 3604,
+        "accepted": 3600,
+        "duplicate_id": 1,
+        "invalid_timestamp": 1,
+        "duration_out_of_range": 1,
+        "invalid_category": 1
+      }
+    }
+  ]
+}

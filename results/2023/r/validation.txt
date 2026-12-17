@@ -1,0 +1,6 @@
+PASS: six SQL marts match SQLite; row count and unique IDs verified.
+Mode: real
+Rows: 5563844
+Unique IDs: 5563844
+R version 4.6.2 (2026-10-29)
+DuckDB: 2.0.1

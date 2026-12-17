@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cyclistic | Relatório analítico</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#edf3f4;font:15px/1.5 system-ui, sans-serif;color:#183c47}
+main{max-width:1140px;margin:auto;padding:30px 22px 48px}header{background:#123d47;color:white;padding:32px;border-radius:16px}
+h1{font-size:clamp(24px,4vw,42px);margin:8px 0}h2{margin:0 0 12px;font-size:22px}p{margin:8px 0}
+.status{color:#fbdab4;font-weight:700;letter-spacing:.04em}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:18px 0}
+.card,section{background:#fff;border:1px solid #d8e4e6;border-radius:13px;padding:18px}.card strong{display:block;font-size:32px;color:#176d73;font-variant-numeric:tabular-nums}
+section{margin:14px 0}.charts{display:grid;grid-template-columns:1fr 1fr;gap:14px}figure{margin:0}img{display:block;width:100%;height:auto}.wide{grid-column:1/-1}
+table{width:100%;border-collapse:collapse;text-align:left}th,td{padding:10px;border-bottom:1px solid #dee7e9;text-align:right}th:first-child,td:first-child{text-align:left}th{background:#eaf2f2}
+footer{color:#526a73;margin-top:22px}a{color:#136b72}.notice{background:#fff5e8;color:#704516;padding:12px 16px;border-radius:10px}
+@media(max-width:700px){.grid,.charts{grid-template-columns:1fr}main{padding:12px}header{padding:20px}.wide{grid-column:auto}table{font-size:13px}}
+</style></head><body><main><header><div class="status">DIVVY • VIAGENS DE 2023</div><h1>Cyclistic Bike-Share Analytics</h1>
+<p>Comparativo de viagens entre usuários casuais e assinantes anuais · Ano de referência: 2023</p></header>
+<div class="grid"><div class="card">Viagens válidas<strong>5.563.844</strong></div><div class="card">Duração média ponderada<strong>15,6 min</strong></div>
+<div class="card">Aproveitamento dos registros<strong>97,3%</strong></div></div>
+<p class="notice">Resultados descritivos do recorte validado. Não demonstram causalidade ou conversão. Cada registro é uma viagem, não uma pessoa.</p>
+<section><h2>Comparação de categorias</h2><table><thead><tr><th>Categoria</th><th>Viagens</th><th>Participação</th><th>Média (min)</th></tr></thead><tbody><tr><td>Casual</td><td>2.000.487</td><td>36,0%</td><td>21,2</td></tr><tr><td>Assinante</td><td>3.563.357</td><td>64,0%</td><td>12,4</td></tr></tbody></table></section>
+<section class="charts"><figure class="wide"><img alt="Série mensal de viagens por categoria" src="monthly.png"></figure>
+<figure><img alt="Viagens distribuídas pelos sete dias da semana" src="weekday.png"></figure>
+<figure><img alt="Viagens por hora de início" src="hourly.png"></figure></section>
+<section><h2>Qualidade dos dados</h2><p>156.033 registros rejeitados. 1.319.433 viagens válidas sem estação inicial ou final.</p>
+<table><thead><tr><th>Controle</th><th>Registros</th></tr></thead><tbody><tr><td>input</td><td>5.719.877</td></tr><tr><td>accepted</td><td>5.563.844</td></tr><tr><td>duration_out_of_range</td><td>156.033</td></tr></tbody></table></section>
+<section><h2>Próximos passos para o negócio</h2><ul><li>Validar volume e participação por categoria e período.</li><li>Investigar hipóteses de campanhas por hora e dia, sem inferir motivação a partir das viagens.</li><li>Medir conversão em teste controlado com dados agregados de marketing independentes.</li></ul></section>
+<footer>Ricardo Oliveira Junqueira Leite · Portfólio educacional independente · <a href="https://divvybikes.com/system-data">Fonte oficial para execução real</a></footer></main></body></html>

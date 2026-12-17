@@ -1,0 +1,5 @@
+# Optional visualization dependency. Python 3.11+ includes all ETL/SQL dependencies.
+matplotlib>=3.8,<4
+
+# Optional independent SQL validation
+duckdb>=1.1,<2

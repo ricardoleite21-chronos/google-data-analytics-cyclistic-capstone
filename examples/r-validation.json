@@ -1,0 +1,40 @@
+{
+  "engine": "R/DuckDB",
+  "r_version": "R version 4.6.2 (2026-10-29)",
+  "duckdb_version": "2.0.1",
+  "mode": "demo",
+  "rows": 3600,
+  "unique_ids": 3600,
+  "checks": [
+    {
+      "query": "01_rider_summary.sql",
+      "rows": 2,
+      "status": "PASS"
+    },
+    {
+      "query": "02_monthly.sql",
+      "rows": 24,
+      "status": "PASS"
+    },
+    {
+      "query": "03_weekday.sql",
+      "rows": 14,
+      "status": "PASS"
+    },
+    {
+      "query": "04_hourly.sql",
+      "rows": 17,
+      "status": "PASS"
+    },
+    {
+      "query": "05_bike_mix.sql",
+      "rows": 4,
+      "status": "PASS"
+    },
+    {
+      "query": "06_weekend.sql",
+      "rows": 2,
+      "status": "PASS"
+    }
+  ]
+}

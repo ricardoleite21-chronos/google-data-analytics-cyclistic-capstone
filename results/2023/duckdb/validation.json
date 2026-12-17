@@ -1,0 +1,39 @@
+{
+  "engine": "DuckDB",
+  "version": "1.5.6",
+  "mode": "real",
+  "rows": 5563844,
+  "unique_ids": 5563844,
+  "checks": [
+    {
+      "query": "01_rider_summary.sql",
+      "rows": 2,
+      "status": "PASS"
+    },
+    {
+      "query": "02_monthly.sql",
+      "rows": 24,
+      "status": "PASS"
+    },
+    {
+      "query": "03_weekday.sql",
+      "rows": 14,
+      "status": "PASS"
+    },
+    {
+      "query": "04_hourly.sql",
+      "rows": 48,
+      "status": "PASS"
+    },
+    {
+      "query": "05_bike_mix.sql",
+      "rows": 5,
+      "status": "PASS"
+    },
+    {
+      "query": "06_weekend.sql",
+      "rows": 2,
+      "status": "PASS"
+    }
+  ]
+}

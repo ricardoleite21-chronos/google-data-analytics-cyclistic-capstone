@@ -1,0 +1,6 @@
+bike_type,rider_type,trips,avg_minutes
+classic_bike,casual,860752,26.0323
+classic_bike,member,1789030,13.1919
+docked_bike,casual,76114,57.1309
+electric_bike,casual,1063621,14.7803
+electric_bike,member,1774327,11.543

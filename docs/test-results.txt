@@ -1,0 +1,17 @@
+test_all_six_marts (test_duckdb.TestDuckDBParity.test_all_six_marts) ... ok
+test_tampered_reference_detected (test_duckdb.TestDuckDBParity.test_tampered_reference_detected) ... ok
+test_archive_and_mac_metadata (test_pipeline.TestPipeline.test_archive_and_mac_metadata) ... ok
+test_bad_category (test_pipeline.TestPipeline.test_bad_category) ... ok
+test_bad_timestamp (test_pipeline.TestPipeline.test_bad_timestamp) ... ok
+test_date_scope (test_pipeline.TestPipeline.test_date_scope) ... ok
+test_deduplicates_across_files (test_pipeline.TestPipeline.test_deduplicates_across_files) ... ok
+test_demo_pipeline_reconciles_and_reruns (test_pipeline.TestPipeline.test_demo_pipeline_reconciles_and_reruns) ... ok
+test_duration_limits (test_pipeline.TestPipeline.test_duration_limits) ... ok
+test_missing_id (test_pipeline.TestPipeline.test_missing_id) ... ok
+test_missing_station_not_rejected (test_pipeline.TestPipeline.test_missing_station_not_rejected) ... ok
+test_reject_empty_result (test_pipeline.TestPipeline.test_reject_empty_result) ... ok
+test_schema (test_pipeline.TestPipeline.test_schema) ... ok
+test_valid_features (test_pipeline.TestPipeline.test_valid_features) ... ok
+test_weekend (test_pipeline.TestPipeline.test_weekend) ... ok
+Ran 15 tests in 0.329s
+OK

@@ -1,0 +1,3 @@
+rider_type,trips,avg_minutes,total_seconds,trip_share_pct
+casual,1521,46.8067,4271580.0,42.25
+member,2079,21.3853,2667600.0,57.75

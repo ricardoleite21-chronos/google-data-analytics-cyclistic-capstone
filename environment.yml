@@ -1,0 +1,13 @@
+# Optional native R environment. Direct versions observed in successful run.
+# Transitive dependencies are solved by conda-forge.
+name: cyclistic-r
+channels:
+  - conda-forge
+dependencies:
+  - r-base=4.6.2
+  - r-dbi=1.4.0
+  - r-duckdb=2.0.1
+  - r-dplyr=1.2.1
+  - r-ggplot2=4.0.5
+  - r-readr=2.2.0
+  - r-jsonlite=2.0.0

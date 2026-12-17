@@ -1,0 +1,86 @@
+[
+  {
+    "month": "202301",
+    "file": "202301-divvy-tripdata.zip",
+    "url": "https://divvy-tripdata.s3.amazonaws.com/202301-divvy-tripdata.zip",
+    "bytes": 6776711,
+    "sha256": "3829ce324ca42ac2da9803ea916b5ff5c5fbe60545093ceffd372f0ae014f42f"
+  },
+  {
+    "month": "202302",
+    "file": "202302-divvy-tripdata.zip",
+    "url": "https://divvy-tripdata.s3.amazonaws.com/202302-divvy-tripdata.zip",
+    "bytes": 7081095,
+    "sha256": "77544fd32f5788a3a57f9471dfa27cad630dc0dabcaf1225c02592ef8b61a9e0"
+  },
+  {
+    "month": "202303",
+    "file": "202303-divvy-tripdata.zip",
+    "url": "https://divvy-tripdata.s3.amazonaws.com/202303-divvy-tripdata.zip",
+    "bytes": 10265597,
+    "sha256": "3ae4eb6cbaca940f1540cae96fdd6a3552421f835759c316cf2b786e0709d3f7"
+  },
+  {
+    "month": "202304",
+    "file": "202304-divvy-tripdata.zip",
+    "url": "https://divvy-tripdata.s3.amazonaws.com/202304-divvy-tripdata.zip",
+    "bytes": 15398190,
+    "sha256": "d2a82f68c5883ba3a9ac42bfb9b7c17558895541469c0b9fbad5b6dcc3f3e954"
+  },
+  {
+    "month": "202305",
+    "file": "202305-divvy-tripdata.zip",
+    "url": "https://divvy-tripdata.s3.amazonaws.com/202305-divvy-tripdata.zip",
+    "bytes": 23442906,
+    "sha256": "db7aa551017f32bed33e8420940473984e2063704fd060d061944d19622a386d"
+  },
+  {
+    "month": "202306",
+    "file": "202306-divvy-tripdata.zip",
+    "url": "https://divvy-tripdata.s3.amazonaws.com/202306-divvy-tripdata.zip",
+    "bytes": 25661651,
+    "sha256": "8f640fa6f4ab1ffed8b1beafe77a9f35eb4fd9ede78dc92d87b6eb65d909c07c"
+  },
+  {
+    "month": "202307",
+    "file": "202307-divvy-tripdata.zip",
+    "url": "https://divvy-tripdata.s3.amazonaws.com/202307-divvy-tripdata.zip",
+    "bytes": 28544756,
+    "sha256": "07653d13221bcf34cf23c1f686b295ad0a12b18881bd21fe3b103d663e4fd02f"
+  },
+  {
+    "month": "202308",
+    "file": "202308-divvy-tripdata.zip",
+    "url": "https://divvy-tripdata.s3.amazonaws.com/202308-divvy-tripdata.zip",
+    "bytes": 28649391,
+    "sha256": "c9f597ba538776cbb4d273c58110bb9e2e80a0b4a40f503d4eeed4d71514be0d"
+  },
+  {
+    "month": "202309",
+    "file": "202309-divvy-tripdata.zip",
+    "url": "https://divvy-tripdata.s3.amazonaws.com/202309-divvy-tripdata.zip",
+    "bytes": 24894104,
+    "sha256": "a9f243d07e3c128b5a872a6b75f253d7b3671180b99c1f7e667afa7884b21b12"
+  },
+  {
+    "month": "202310",
+    "file": "202310-divvy-tripdata.zip",
+    "url": "https://divvy-tripdata.s3.amazonaws.com/202310-divvy-tripdata.zip",
+    "bytes": 19145928,
+    "sha256": "94f21c3c8aa2fd8df0f0338abbb897b49a5989efeb5336c8ff2e4c040552f468"
+  },
+  {
+    "month": "202311",
+    "file": "202311-divvy-tripdata.zip",
+    "url": "https://divvy-tripdata.s3.amazonaws.com/202311-divvy-tripdata.zip",
+    "bytes": 13165411,
+    "sha256": "4fe1b34d1530868f8798c798196a8e22816114d4e348fc3e130537d7d47445c3"
+  },
+  {
+    "month": "202312",
+    "file": "202312-divvy-tripdata.zip",
+    "url": "https://divvy-tripdata.s3.amazonaws.com/202312-divvy-tripdata.zip",
+    "bytes": 8419815,
+    "sha256": "6306b0611ad0243e42b6af6ba2710fc3bdce63ea1108f2166af4c5d306592c0b"
+  }
+]
